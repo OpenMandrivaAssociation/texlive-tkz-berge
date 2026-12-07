@@ -4,10 +4,10 @@
 Name:		texlive-%{tl_name}
 Epoch:		1
 Version:	2.0
-Release:	%{tl_revision}.1
+Release:	%{tl_revision}.2
 Summary:	Macros for drawing graphs of graph theory
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/tkz/tkz-berge
+URL:		https://ctan.org/pkg/%{tl_name}
 License:	lppl1.3c
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/tkz-berge.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/tkz-berge.doc.r%{tl_revision}.tar.xz
